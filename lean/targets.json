@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011114-C6C1-FirstBinomialSmallPrimeThresholdDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "d0e1f54c12f92a32a09d62a2f82b3b2a90ebee51a2c76d7d981f5091860f4ec6",
+      "source": {
+        "revision": "21d68959cacb437e1d89925dfc0c991b5287f6a0",
+        "path": "README.md",
+        "sha256": "ae50407a3e8a10c1d4fdbeb461c682fd85e7fb55a44c204fd6d04c972aaae3d8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed page 76 (PDF page 6), final paragraph, from the definition of A through “but we do not know how fast”. The prime ranges appear in Theorem 2 on printed page 75.",
+        "prior_credit": "Kurt Mahler proved the bound for the small-prime part of a fixed-length product of consecutive integers. Paul Erdős stated the divergence consequence on page 76. Alexeev, Putterman, Sawhney, Sellke, and Valiant give eventual existence of the threshold in Theorem 2.1 through their upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that the first crossing index $f(n)$ is defined for all sufficiently large $n$ and that $f(n)\\to\\infty$ as $n\\to\\infty$. The divergence assertion is that for every fixed nonnegative integer cutoff $B$ and every sufficiently large $n$, the following inequality holds\n$$\nu(n,k)\\le n^2\\qquad(0\\le k\\le\\min(B,n),\\ k\\in\\mathbb{Z}).\n$$",
+          "title": "Mahler’s consequence for the first binomial coefficient threshold",
+          "value": "The formal statement records the quantifier order of the divergence argument. The cutoff stays fixed as the row index tends to infinity."
+        },
+        "zh": {
+          "statement": "证明对所有充分大的 $n$，首次越过阈值的下标 $f(n)$ 都有定义，且当 $n\\to\\infty$ 时有 $f(n)\\to\\infty$。发散结论是说，对每个固定的非负整数截点 $B$，当 $n$ 充分大时有\n$$\nu(n,k)\\le n^2\\qquad(0\\le k\\le\\min(B,n),\\ k\\in\\mathbb{Z}).\n$$",
+          "title": "二项式系数首次越过阈值的下标趋于无穷",
+          "value": "形式化这一推论可明确发散结论的量词顺序。先固定截点，再让行号趋于无穷。"
+        }
+      }
+    }
+  }
 }
